@@ -8,7 +8,7 @@ gain: ""
 gainLabel: ""
 advantage: ""
 tint: ""
-logo: ""
+logo: "/assets/logos/too-good-to-go.png"
 date: 2026-12-01
 steps: []
 conditions: []

@@ -8,7 +8,7 @@ gain: "5 €"
 gainLabel: "1re commande"
 advantage: "5 € de réduction sur ta première commande"
 tint: ""
-logo: ""
+logo: "/assets/logos/refectory.png"
 date: 2026-12-01
 steps:
   - "Copie le code ci-dessus."
@@ -39,6 +39,6 @@ draft: false
 
 ## Mon avis sur Refectory
 
-Je commande parfois mon déjeuner sur Refectory, au travail.
+Refectory livre des repas au bureau. J'y commande parfois mon déjeuner, au travail.
 
 Avec mon code, tu as 5 € de réduction sur ta première commande, à partir de 7,90 € d'achat. Pense à le saisir avant de valider ton panier.
