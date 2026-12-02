@@ -19,13 +19,14 @@ narrow: true
       <div class="offer__code">{{ code }}</div>
       {%- set btnClass = "btn--lg" %}{% set copyLabel = "Copier le code" %}
       {% include "copy-button.njk" %}
+      {%- elif expired %}
       {%- elif link %}
       <a class="btn btn--lg" href="/go/{{ slug }}" rel="sponsored nofollow">S'inscrire avec mon lien{% include "icons/external.njk" %}</a>
       {%- else %}
       <a class="btn btn--lg" href="{{ contactUrl }}">Me demander le parrainage par e-mail</a>
       {%- endif %}
     </div>
-    {%- if code and link %}
+    {%- if code and link and not expired %}
     <a class="offer__site" href="/go/{{ slug }}" rel="sponsored nofollow">Aller sur le site de {{ title }}{% include "icons/external.njk" %}</a>
     {%- endif %}
     <p class="offer__disclosure">{% if kind == "Affiliation" %}Lien affilié : je touche une commission si tu t'inscris par ce lien.{% else %}Parrainage : tu reçois l'avantage indiqué, et j'ai souvent une petite prime de mon côté.{% endif %} <a href="/#comment-ca-marche">Comment ça marche</a></p>

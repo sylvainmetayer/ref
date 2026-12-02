@@ -28,6 +28,7 @@ sources:
     url: "https://www.anthropic.com/legal/guest-pass-terms"
   - label: "Aide Claude : Guest Pass"
     url: "https://support.claude.com/en/articles/13456702-claude-code-claude-cowork-and-claude-design-guest-passes"
+validUntil: 2026-12-01
 verifiedOn: 2026-11-13
 draft: false
 ---
