@@ -3,13 +3,14 @@ layout: base.njk
 metaTitle: "Codes et liens de parrainage de Sylvain"
 ---
 {%- set categories = collections.referrals | categories %}
+<main id="contenu">
 <section class="hero">
   <h1>Des bonus à récupérer, <mark>en un copier-coller.</mark></h1>
   <p>Mes codes parrainage et promo, à jour. Copie, colle à l'inscription, profite.</p>
 </section>
 
 {%- if categories.length > 1 %}
-<nav class="filters" aria-label="Filtrer les services">
+<div class="filters" role="search" aria-label="Filtrer les services">
   <label class="sr-only" for="filter-text">Chercher un service</label>
   <input id="filter-text" class="filters__search" type="search" placeholder="Chercher un service" autocomplete="off">
   <div class="filters__list">
@@ -19,10 +20,9 @@ metaTitle: "Codes et liens de parrainage de Sylvain"
     {%- endfor %}
   </div>
   <p class="filters__count" aria-live="polite"></p>
-</nav>
+</div>
 {%- endif %}
 
-<main id="contenu">
   <ul class="cards">
   {%- for item in collections.referrals %}
     {%- set r = item.data %}
