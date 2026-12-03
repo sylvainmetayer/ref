@@ -21,6 +21,7 @@
   --step-bg: #FFEDD5;
   --step-ink: #9A3412;
   --visited: #5B21B6;
+  --on-accent: #FFFFFF;
   --font: "Bricolage Grotesque", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
 }
@@ -45,7 +46,7 @@ a:hover { color: var(--accent); }
 .icon--external { width: 0.85em; height: 0.85em; margin-left: 0.2em; vertical-align: -0.05em; }
 .btn .icon--external { margin-left: 0; }
 .icon { flex: none; }
-.skip-link { position: absolute; left: 16px; top: -100px; z-index: 10; padding: 10px 16px; border-radius: 10px; background: var(--ink); color: #FFFFFF; font-weight: 600; }
+.skip-link { position: absolute; left: 16px; top: -100px; z-index: 10; padding: 10px 16px; border-radius: 10px; background: var(--ink); color: var(--surface); font-weight: 600; }
 .skip-link:focus { top: 16px; }
 
 .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
@@ -56,7 +57,7 @@ a:hover { color: var(--accent); }
 .brand { min-height: 44px; display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 21px; letter-spacing: -0.02em; }
 .brand__mark {
   width: 34px; height: 34px; border-radius: 10px;
-  background: var(--accent); color: #FFFFFF;
+  background: var(--accent); color: var(--on-accent);
   display: flex; align-items: center; justify-content: center;
   font-family: var(--mono); font-size: 16px; transform: rotate(-6deg);
 }
@@ -64,6 +65,8 @@ a:hover { color: var(--accent); }
 .nav-link { min-height: 44px; display: flex; align-items: center; gap: 8px; font-weight: 500; }
 button.nav-link { padding: 0; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 500; cursor: pointer; }
 button.nav-link:hover { color: var(--accent); }
+.theme-toggle { min-width: 44px; justify-content: center; }
+.theme-toggle svg { width: 20px; height: 20px; }
 kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
 
 /* Fil d'Ariane */
@@ -93,7 +96,7 @@ kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-
 /* Accroche */
 .hero { padding: 40px 0 28px; max-width: 680px; }
 .hero h1 { margin: 0 0 14px; font-size: clamp(32px, 5vw, 52px); line-height: 1.05; font-weight: 800; letter-spacing: -0.04em; }
-.hero mark { background: var(--highlight); color: inherit; padding: 0 8px; border-radius: 8px; }
+.hero mark { background: var(--highlight); color: #1B1B2F; padding: 0 8px; border-radius: 8px; }
 .hero p { margin: 0; font-size: 18px; color: var(--ink-soft); }
 
 /* Filtres */
@@ -106,7 +109,7 @@ kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-
   background: var(--surface); color: var(--ink);
   font: inherit; font-size: 15px; font-weight: 500; cursor: pointer;
 }
-.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #FFFFFF; font-weight: 600; }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface); font-weight: 600; }
 
 /* Cartes */
 .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
@@ -121,6 +124,9 @@ kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-
 .card__title { flex: 1 1 6em; min-width: 0; }
 .card__title h2 { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.25; }
 .card__title a { text-decoration: none; }
+/* Cible de 24px, sans chevaucher le lien de catégorie juste dessous (WCAG 2.5.8) */
+.card__title h2 a { display: inline-block; min-height: 24px; }
+.card .meta { margin-top: 4px; }
 /* Toute la carte mène à la fiche ; le cadre du code et ses boutons restent au-dessus */
 .card__title h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 18px; }
 .card:hover .card__title h2 a { text-decoration: underline; }
@@ -128,7 +134,7 @@ kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-
 .card .code-box, .card .meta a { position: relative; z-index: 1; }
 .card .meta a { padding-block: 5px; } /* zone tactile de 24px au-dessus du lien de la carte */
 .meta { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
-.badge { font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: var(--ink); color: #FFFFFF; letter-spacing: 0.02em; text-transform: uppercase; }
+.badge { white-space: nowrap; font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: var(--ink); color: var(--surface); letter-spacing: 0.02em; text-transform: uppercase; }
 .gain { flex: none; margin-left: auto; text-align: right; }
 .gain__value { font-size: 25px; font-weight: 800; line-height: 1; color: var(--accent); letter-spacing: -0.02em; }
 .gain__label { margin-top: 3px; font-size: 12px; color: var(--muted); }
@@ -137,7 +143,7 @@ kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-
   width: 48px; height: 48px; flex: none; border-radius: 14px; overflow: hidden;
   background: var(--tint, var(--code-bg));
   display: flex; align-items: center; justify-content: center;
-  font-weight: 800; font-size: 21px;
+  font-weight: 800; font-size: 21px; color: #1B1B2F;
 }
 .logo picture { display: contents; }
 .logo img { width: 100%; height: 100%; object-fit: contain; }
@@ -154,11 +160,11 @@ kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-
 .btn {
   height: 44px; min-width: 96px; padding: 0 14px;
   border: 0; border-radius: 10px;
-  background: var(--accent); color: #FFFFFF;
+  background: var(--accent); color: var(--on-accent);
   font: inherit; font-size: 15px; font-weight: 700; text-decoration: none; cursor: pointer;
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
 }
-.btn:hover { color: #FFFFFF; filter: brightness(1.08); }
+.btn:hover { color: var(--on-accent); filter: brightness(1.08); }
 .btn--lg { flex: 1 1 160px; height: 58px; border-radius: 12px; font-size: 17px; }
 .copy-button .icon { display: none; }
 .copy-button.is-copied { background: var(--success); }
@@ -168,7 +174,7 @@ kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-
 .detail { display: flex; flex-direction: column; gap: 18px; }
 .offer { background: var(--tint); border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 20px; }
 .offer__brand { display: flex; align-items: center; gap: 14px; }
-.offer .logo { width: 60px; height: 60px; border-radius: 17px; background: var(--surface); font-size: 26px; }
+.offer .logo { width: 60px; height: 60px; border-radius: 17px; background: #FFFFFF; font-size: 26px; }
 .offer__name { font-weight: 700; font-size: 18px; }
 .offer__meta { font-size: 14px; color: var(--ink-soft); }
 .offer h1 { margin: 0; font-size: clamp(30px, 4.5vw, 42px); line-height: 1.08; font-weight: 800; letter-spacing: -0.04em; }
@@ -285,8 +291,36 @@ kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 6px; font-
   .site-footer { flex-direction: column; gap: 0; margin-top: 32px; padding: 12px 0 28px; font-size: 13px; }
 }
 
+/* Thème sombre : réglage du système, ou choix du bouton de l'en-tête (data-theme, cf. theme.js).
+   Sans light-dark() (navigateurs d'avant 2024), le site reste clair et le bouton masqué. */
+@supports (color: light-dark(#000, #fff)) {
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#F3F4F9, #14151F);
+    --surface: light-dark(#FFFFFF, #1E2030);
+    --ink: light-dark(#1B1B2F, #ECEDF5);
+    --ink-soft: light-dark(#4B4F63, #C3C6D6);
+    --muted: light-dark(#5B5F73, #A3A7BC);
+    --line: light-dark(#DCDFEA, #33364A);
+    --card-line: light-dark(#E6E8F0, #2A2D40);
+    --accent: light-dark(#C2410C, #FB923C);
+    --success: light-dark(#15803D, #4ADE80);
+    --code-bg: light-dark(#F7F8FC, #171826);
+    --code-line: light-dark(#C9CCDA, #4A4E66);
+    --step-bg: light-dark(#FFEDD5, #431407);
+    --step-ink: light-dark(#9A3412, #FDBA74);
+    --visited: light-dark(#5B21B6, #C4B5FD);
+    --on-accent: light-dark(#FFFFFF, #1B1B2F);
+  }
+  :root[data-theme="light"] { color-scheme: light; }
+  :root[data-theme="dark"] { color-scheme: dark; }
+  /* La teinte pastel du service, assombrie en sombre pour garder le texte clair lisible */
+  .offer { background: light-dark(var(--tint), color-mix(in srgb, var(--tint) 20%, var(--surface))); }
+}
+
 /* Impression : le contenu seul, sans navigation ni boutons */
 @media print {
+  :root { color-scheme: light !important; }
   body { background: #FFFFFF; }
   .skip-link, .site-header, .filters, .site-footer, .btn, .offer__site, section:has(> .others) { display: none !important; }
   .card, .panel, .offer { box-shadow: none; border: 1px solid var(--line); break-inside: avoid; }

@@ -10,17 +10,39 @@ if (navigator.clipboard) {
     const initial = label.textContent;
     let timer;
     button.hidden = false;
+    const status = document.querySelector(".copy-status");
     button.addEventListener("click", async () => {
       // Presse-papiers refusé (permission, page sans focus) : on le dit au lieu de rester muet
       const copied = await navigator.clipboard.writeText(button.dataset.copy).then(() => true, () => false);
       button.classList.toggle("is-copied", copied);
       label.textContent = !copied ? "Copie refusée" : initial === "Copier" ? "Copié" : "Code copié";
+      status.textContent = copied ? "Code copié" : "Copie refusée";
       clearTimeout(timer);
       timer = setTimeout(() => {
         button.classList.remove("is-copied");
         label.textContent = initial;
+        status.textContent = "";
       }, 2000);
     });
+  });
+}
+
+// Bouton clair/sombre : part du thème affiché (choix enregistré, sinon réglage du système)
+const themeButton = document.querySelector(".theme-toggle");
+if (themeButton && CSS.supports("color", "light-dark(#000, #fff)")) {
+  const root = document.documentElement;
+  const isDark = () => (root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches);
+  const label = () => themeButton.setAttribute("aria-label", isDark() ? "Passer au thème clair" : "Passer au thème sombre");
+  label();
+  themeButton.hidden = false;
+  themeButton.addEventListener("click", () => {
+    root.dataset.theme = isDark() ? "light" : "dark";
+    try {
+      localStorage.setItem("theme", root.dataset.theme);
+    } catch {
+      // stockage local indisponible : le choix vaut pour cette page
+    }
+    label();
   });
 }
 
