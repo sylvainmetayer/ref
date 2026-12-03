@@ -21,6 +21,8 @@
         <code>{{ r.code }}</code>
         {%- set code = r.code %}{% set btnClass = "" %}{% set copyLabel = "Copier" %}
         {% include "copy-button.njk" %}
+        {%- elif r.expired %}
+        <span class="code-box__label">Offre expirée</span>
         {%- elif r.link %}
         <span class="code-box__label">{{ "Lien affilié" if r.kind == "Affiliation" else "Lien de parrainage" }}</span>
         <a class="btn" href="/go/{{ r.slug }}" rel="sponsored nofollow">Ouvrir<span class="sr-only"> le lien {{ r.title }}</span>{% include "icons/external.njk" %}</a>

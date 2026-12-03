@@ -15,20 +15,20 @@ export default function (eleventyConfig) {
   // Minification de la feuille de styles et du script à la génération (pas en --serve)
   eleventyConfig.on("eleventy.after", async ({ dir, runMode }) => {
     if (runMode !== "build") return;
-    for (const [file, loader] of [["assets/style.css", "css"], ["assets/main.js", "js"]]) {
+    for (const [file, loader] of [["assets/style.css", "css"], ["assets/main.js", "js"], ["assets/theme.js", "js"]]) {
       const path = `${dir.output}/${file}`;
       const { code } = await transform(await readFile(path, "utf8"), { loader, minify: true });
       await writeFile(path, code);
     }
   });
 
-  // Services publiés (draft: true exclus), triés par nom
+  // Services publiés (draft: true exclus), triés par nom, offres expirées en dernier
   let referrals = [];
   const published = (api) =>
     api
       .getFilteredByGlob("src/referrals/*.md")
       .filter((item) => !item.data.draft)
-      .sort((a, b) => a.data.title.localeCompare(b.data.title, "fr"));
+      .sort((a, b) => Boolean(a.data.expired) - Boolean(b.data.expired) || a.data.title.localeCompare(b.data.title, "fr"));
   eleventyConfig.addCollection("referrals", (api) => (referrals = published(api)));
 
   // Une page /parrainage-<catégorie>/ par catégorie d'au moins 3 fiches publiées : en dessous,

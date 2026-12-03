@@ -10,12 +10,12 @@ eleventyComputed:
   metaDesc: "Mes liens et codes de parrainage en {{ cat.name | lower }} : {{ cat.items | titleList }}. L'avantage et mon avis sur chacun."
 ---
 <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/">{% include "icons/back.njk" %}Tous les codes</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ cat.name }}</span></nav>
+<main id="contenu">
 <section class="hero">
   <h1>Parrainages {{ cat.name | lower }}</h1>
   <p>Les {{ cat.items.length }} services de cette catégorie que j'utilise : {{ cat.items | titleList }}.</p>
 </section>
 
-<main id="contenu">
   <ul class="cards">
   {%- for item in cat.items %}
     {%- set r = item.data %}
