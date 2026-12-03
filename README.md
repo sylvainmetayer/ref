@@ -69,7 +69,7 @@ Pages vues uniquement, sans cookie ni identifiant : Cloudflare Web Analytics, be
 - Version de Node : lue depuis `.node-version`
 - Domaine personnalisé : `ref.sylvain.dev`
 
-Sur sylvain.dev (Netlify), rediriger l'ancienne page dans `_redirects` :
+Sur sylvain.dev (Cloudflare Pages), rediriger l'ancienne page dans `_redirects` :
 
 ```
 /parrainage   https://ref.sylvain.dev/  301
