@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <meta name="generator" content="Eleventy">
   {%- set pageTitle = metaTitle or site.name %}
   {%- if page.url == "/" %}
@@ -80,6 +81,8 @@
   <link rel="stylesheet" href="/assets/style.css">
   {#- Filtres visibles dès le HTML (les afficher en JS décalait les cartes : CLS 0,19 en mobile) ; sans JS ils ne marchent pas, on les masque. Fichier et non <style> : la CSP interdit le style en ligne #}
   <noscript><link rel="stylesheet" href="/assets/noscript.css"></noscript>
+  {#- Thème choisi appliqué avant le premier affichage (script bloquant, minuscule) ; fichier et non <script> en ligne : CSP #}
+  <script src="/assets/theme.js"></script>
   <script src="/assets/main.js" defer></script>
   {%- if site.cfBeaconToken %}
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cfBeaconToken }}"}'></script>
@@ -92,6 +95,7 @@
       <a href="/" class="brand"><span class="brand__mark" aria-hidden="true">%</span><span class="brand__text">{{ site.brand }}</span></a>
       <nav class="site-nav" aria-label="Menu">
         <button type="button" class="nav-link search-open" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" hidden>Rechercher <kbd>Ctrl K</kbd></button>
+        <button type="button" class="nav-link theme-toggle" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
         <a href="{{ site.authorUrl }}" class="nav-link">À propos{% include "icons/external.njk" %}</a>
       </nav>
     </header>
@@ -104,6 +108,9 @@
       <span><a href="{{ site.repo }}" hreflang="en">Voir les sources (GitHub, en anglais){% include "icons/external.njk" %}</a> · <a href="{{ site.repo }}/issues/new" hreflang="en">Un code ne marche plus ? (GitHub, en anglais){% include "icons/external.njk" %}</a></span>
     </footer>
   </div>
+
+  {#- Annonce « Code copié » aux lecteurs d'écran : le bouton garde son aria-label #}
+  <p class="sr-only copy-status" role="status"></p>
 
   <dialog class="search" aria-labelledby="search-title">
     <div class="search__head">

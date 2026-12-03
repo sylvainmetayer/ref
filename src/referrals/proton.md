@@ -26,11 +26,11 @@ faq:
   - q: "Comment utiliser le crédit ?"
     a: "Il est déduit automatiquement de ton prochain renouvellement. Il n'est ni remboursable ni échangeable contre de l'argent."
 sources:
-  - label: "Conditions du programme de parrainage Proton (9 décembre 2025)"
+  - label: "Conditions du programme de parrainage Proton (2 décembre 2026)"
     url: "https://proton.me/legal/terms-referral-program"
   - label: "Aide Proton : programme de parrainage"
     url: "https://proton.me/support/referral-program"
-verifiedOn: 2026-11-13
+verifiedOn: 2026-12-03
 draft: false
 ---
 
