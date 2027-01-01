@@ -12,22 +12,22 @@ logo: "/assets/logos/la-banque-postale.png"
 conditions:
   - "Formule de compte, hors Formule Simplicité"
   - "Prime versée sous 3 mois"
-validUntil: 2026-12-31
+validUntil: 2027-12-31
 metaTitle: ""
-metaDesc: "Lien de parrainage La Banque Postale : 50 € pour toi à l'ouverture d'une Formule de compte, jusqu'au 31 décembre 2026. Mon avis de client de longue date."
+metaDesc: "Lien de parrainage La Banque Postale : 50 € pour toi à l'ouverture d'une Formule de compte, jusqu'au 31 décembre 2027. Mon avis de client de longue date."
 faq:
   - q: "Combien reçoit le filleul à La Banque Postale ?"
     a: "50 €, comme le parrain. La prime est versée sur le compte courant La Banque Postale dans un délai de 3 mois."
   - q: "Quelle formule faut-il ouvrir ?"
-    a: "Une Formule de Compte, sauf la formule Simplicité. La souscription doit être acceptée par la banque et intervenir avant le 31 décembre 2026."
+    a: "Une Formule de Compte, sauf la formule Simplicité. La souscription doit être acceptée par la banque et intervenir avant le 31 décembre 2027."
   - q: "Qui peut être filleul à La Banque Postale ?"
-    a: "Une personne majeure, résidente fiscale en France, qui n'a jamais été cliente de La Banque Postale et qui n'ouvre pas le compte pour un usage professionnel. Détenir seulement un Livret A à La Banque Postale n'empêche pas d'être parrainé."
+    a: "Une personne majeure, résidente fiscale en France, qui n'est pas cliente de La Banque Postale et n'ouvre pas le compte pour un usage professionnel. Un ancien client peut être parrainé s'il n'a jamais touché de prime de parrainage. Détenir seulement un Livret A à La Banque Postale n'empêche pas d'être parrainé, sauf si une carte de retrait y est associée."
 sources:
   - label: "Offre de parrainage La Banque Postale"
-    url: "https://www.labanquepostale.fr/particulier/comptes-et-cartes/offre-parrainage.html"
-  - label: "Règlement du parrainage La Banque Postale, du 1er décembre 2025 au 31 décembre 2026"
-    url: "https://www.labanquepostale.fr/content/dam/lbp/documents/pph/contenus/reglements/2026/reglement-parrainage-remunere-011225-au-311226-vdef.pdf"
-verifiedOn: 2026-12-03
+    url: "https://parrainage.labanquepostale.fr/"
+  - label: "Règlement du parrainage La Banque Postale, du 1er décembre 2026 au 31 décembre 2027"
+    url: "https://parrainage.labanquepostale.fr/cgu_lbp_5.pdf"
+verifiedOn: 2027-01-01
 draft: false
 ---
 
