@@ -20,6 +20,7 @@ validUntil: ""
 metaTitle: "Too Good To Go : mon lien d'invitation"
 metaDesc: "Mon lien d'invitation Too Good To Go, l'appli de paniers anti-gaspi. Aucun avantage pour toi à l'inscription, je reçois un bon de 2,50 €. Mon avis."
 verifiedOn: 2026-12-03
+noindex: true
 draft: false
 ---
 

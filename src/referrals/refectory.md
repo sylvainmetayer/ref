@@ -36,6 +36,7 @@ sources:
   - label: "Conditions des offres en cours de Refectory"
     url: "https://www.refectory.fr/conditions-des-offres-en-cours"
 verifiedOn: 2026-12-03
+noindex: true
 draft: false
 ---
 

@@ -36,6 +36,7 @@ sources:
   - label: "Modalités du programme de parrainage EDF"
     url: "https://particulier.edf.fr/content/dam/2-Actifs/Documents/parrainage/modalites-programme-parrainage-edf.pdf"
 verifiedOn: 2026-11-19
+noindex: true
 draft: false
 ---
 

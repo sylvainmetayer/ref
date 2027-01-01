@@ -22,6 +22,7 @@ sources:
   - label: "Aide Merci Facteur : bénéficier du code de parrainage"
     url: "https://www.merci-facteur.com/faq/c12-merci-facteur-particuliers/c26-commande-en-cours/q311-ou-renseigner-un-code-de-parrainage/"
 verifiedOn: 2026-11-18
+noindex: true
 draft: false
 ---
 

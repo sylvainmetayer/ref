@@ -88,5 +88,6 @@ content:
       - { name: validUntil, label: Valable jusqu'au, type: date, default: "", options: { format: yyyy-MM-dd } }
       - { name: metaTitle, label: Titre Google, type: string, description: "Vide = « Code/Lien de parrainage X : gain ». Viser 60 caractères max." }
       - { name: metaDesc, label: Description Google, type: text, description: "Vide = générée. Viser 150 caractères environ." }
+      - { name: noindex, label: Hors de Google, type: boolean, default: false, description: "Avis trop court : la fiche reste en ligne, sans être proposée aux moteurs. À décocher une fois l'avis étoffé (80 mots environ)" }
       - { name: draft, label: Brouillon, type: boolean, default: false }
       - { name: body, label: Texte de la page (SEO), type: rich-text, options: { format: markdown } }
