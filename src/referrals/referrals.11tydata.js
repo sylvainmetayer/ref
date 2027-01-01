@@ -45,10 +45,13 @@ export default {
     // Titre Google : le H1 plus l'année du build (requête « code parrainage X 2026 »), sauf surcharge
     // (un titre surchargé reçoit l'année après le premier nom du service)
     metaTitle: (data) => {
+      // Offre finie : ni année ni gain dans Google, la fiche ne les donne plus
+      if (data.expired) return `Parrainage ${data.title} : offre expirée`;
       const year = data.build.date.getFullYear();
       return data.metaTitle ? data.metaTitle.replace(data.title, `${data.title} ${year}`) : headline(data, year);
     },
     metaDesc: (data) =>
+      (data.expired && `L'offre de parrainage ${data.title} est expirée. Mon avis sur ${data.title}, et les conditions qu'elle avait.`) ||
       data.metaDesc ||
       `${data.advantage ? `${data.advantage} chez ${data.title}` : `Inscris-toi chez ${data.title}`} avec mon ${data.code ? "code" : "lien"} de parrainage. Mon avis sur ${data.title} et les étapes pour profiter de l'offre.`,
   },

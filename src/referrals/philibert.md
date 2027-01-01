@@ -25,6 +25,7 @@ sources:
   - label: "Page parrainage de Philibert"
     url: "https://www.philibertnet.com/fr/content/17-parrainage"
 verifiedOn: 2026-11-13
+noindex: true
 draft: false
 ---
 

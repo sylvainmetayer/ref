@@ -49,7 +49,9 @@ Le nom du fichier donne les URLs :
 | `/parrainage-<catégorie>/` | Page d'une catégorie, générée dès 3 fiches publiées |
 | `/go/<slug>` | Redirection 302 vers le lien de parrainage (Pages Function) |
 
-`metaTitle` / `metaDesc` peuvent être ajoutés dans le frontmatter pour surcharger les valeurs générées.
+`metaTitle` / `metaDesc` peuvent être ajoutés dans le frontmatter pour surcharger les valeurs générées. Une offre expirée les ignore : son titre dit « offre expirée », sans année ni gain.
+
+`noindex: true` garde la fiche en ligne mais la retire de Google et du sitemap. Il sert aux avis trop courts (moins de 80 mots environ), que Google n'indexe pas : à enlever une fois l'avis étoffé.
 
 ## Édition (Pages CMS)
 
@@ -68,6 +70,7 @@ Pages vues uniquement, sans cookie ni identifiant : Cloudflare Web Analytics, be
 - Functions : dossier `functions/` détecté automatiquement
 - Version de Node : lue depuis `.node-version`
 - Domaine personnalisé : `ref.sylvain.dev`
+- Bing : `scripts/indexnow.js` annonce les pages nouvelles ou modifiées pendant le build de production
 
 Sur sylvain.dev (Cloudflare Pages), rediriger l'ancienne page dans `_redirects` :
 

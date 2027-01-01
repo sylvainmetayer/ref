@@ -27,6 +27,7 @@ sources:
   - label: "Conditions du programme de parrainage Horace"
     url: "https://horace.com/fr/horace-referral-terms"
 verifiedOn: 2026-11-18
+noindex: true
 draft: false
 ---
 

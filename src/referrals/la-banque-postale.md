@@ -28,6 +28,7 @@ sources:
   - label: "Règlement du parrainage La Banque Postale, du 1er décembre 2026 au 31 décembre 2027"
     url: "https://parrainage.labanquepostale.fr/cgu_lbp_5.pdf"
 verifiedOn: 2027-01-01
+noindex: true
 draft: false
 ---
 

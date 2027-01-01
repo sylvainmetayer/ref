@@ -8,7 +8,7 @@ eleventyExcludeFromCollections: true
 {%- for cat in collections.categoryPages %}
   <url><loc>{{ site.url }}{{ cat.url }}</loc></url>
 {%- endfor %}
-{%- for item in collections.referrals %}
-  <url><loc>{{ site.url }}{{ item.url }}</loc>{% if item.data.verifiedOn %}<lastmod>{{ item.data.verifiedOn | isoDate }}</lastmod>{% endif %}</url>
+{%- for item in collections.referrals %}{% if not item.data.noindex %}
+  <url><loc>{{ site.url }}{{ item.url }}</loc>{% if item.data.verifiedOn %}<lastmod>{{ item.data.verifiedOn | isoDate }}</lastmod>{% endif %}</url>{% endif %}
 {%- endfor %}
 </urlset>

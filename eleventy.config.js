@@ -2,6 +2,8 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { transform } from "esbuild";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import { png } from "./scripts/og/image.js";
+import indexnow from "./scripts/indexnow.js";
+import site from "./src/_data/site.json" with { type: "json" };
 
 const shortDate = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", year: "numeric" });
 const longDate = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric" });
@@ -52,6 +54,8 @@ export default function (eleventyConfig) {
       await writeFile(`${dir.output}/assets/og/${slug}.png`, png({ heading, slug, logo, tint, host: new URL(data.site.url).host }));
     }
   });
+
+  eleventyConfig.on("eleventy.after", ({ dir }) => indexnow(dir.output, site.url));
 
   eleventyConfig.addFilter("shortDate", (date) => shortDate.format(new Date(date)));
   eleventyConfig.addFilter("isoDate", (date) => new Date(date).toISOString().slice(0, 10));

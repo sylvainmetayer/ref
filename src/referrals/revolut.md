@@ -33,6 +33,7 @@ sources:
   - label: "Conditions de parrainage Revolut (France, version 2.0.2)"
     url: "https://cdn.revolut.com/terms_and_conditions/pdf/conditions_de_parrainage_6c05048d_2.0.2_1784303326_fr.pdf"
 verifiedOn: 2026-11-13
+noindex: true
 draft: false
 ---
 

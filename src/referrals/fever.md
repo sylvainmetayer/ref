@@ -26,6 +26,7 @@ sources:
   - label: "Centre d'aide Fever : How do I use a voucher or a gift card?"
     url: "https://support.feverup.com/hc/en-us/articles/38987663451668-How-do-I-use-a-voucher-or-a-gift-card"
 verifiedOn: 2026-11-19
+noindex: true
 draft: false
 ---
 

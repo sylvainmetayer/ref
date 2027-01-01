@@ -24,6 +24,7 @@ sources:
   - label: "Conditions des abonnements payants Spotify, section Essais"
     url: "https://www.spotify.com/fr/legal/paid-subscription-terms/"
 verifiedOn: 2026-12-03
+noindex: true
 draft: false
 ---
 
