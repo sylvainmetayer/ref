@@ -42,6 +42,6 @@ draft: false
 
 ## Mon avis sur Refectory
 
-Refectory livre des repas au bureau. J'y commande parfois mon déjeuner, au travail.
+Refectory livre des repas au bureau. J'y commande parfois mon déjeuner, au travail. C'est pratique, je n'ai ni à sortir ni à préparer mon repas, et je suis content de la qualité et du choix.
 
 Mon code vaut pour ta première commande, à partir de 7,90 € d'achat. Refectory ne précise pas le montant de la réduction dans ses conditions. Pense à saisir le code avant de valider ton panier.

@@ -32,6 +32,6 @@ draft: false
 
 ## Mon avis sur Fever
 
-Fever est une billetterie de sorties : concerts, expositions, visites. Je m'en sers pour trouver des idées de sorties et pour offrir des billets à des proches. J'y ai pris des places pour des expositions et des concerts Candlelight.
+Fever est une billetterie de sorties : concerts, expositions, visites. Je m'en sers pour trouver des idées de sorties et pour offrir des billets à des proches. J'y ai pris des places pour des expositions et des concerts Candlelight. Parmi mes sorties, il y a eu Luminiscence à Bordeaux, très beau, et Harry Potter : L'Expérience en Forêt Interdite à Toulouse, superbe.
 
 Avec mon code, tu as 5 € de réduction sur ton premier événement.

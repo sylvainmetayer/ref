@@ -26,6 +26,6 @@ draft: false
 
 ## Mon avis sur Too Good To Go
 
-Too Good To Go est une application contre le gaspillage alimentaire. J'y prends un panier de temps en temps.
+Too Good To Go est une application contre le gaspillage alimentaire. J'y prends un panier de temps en temps. Le contenu est inégal d'une fois à l'autre. J'ai aussi Phenix, et je n'ai pas de préférence : je prends l'un ou l'autre selon ce qui est disponible.
 
 Ce lien d'invitation ne te donne aucun avantage. Si tu t'inscris avec, je reçois un bon de 2,50 €, valable 21 jours.
